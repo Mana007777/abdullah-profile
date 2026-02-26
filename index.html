@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Abdullah - Laravel Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Pixel + Clean fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=press-start-2p:400|inter:400,500,600" rel="stylesheet">
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        .pixelated {
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+        }
+
+        body {
+            background-color: #09090b;
+            color: #f4f4f5;
+        }
+    </style>
+</head>
+
+<body class="bg-zinc-950 text-zinc-100 font-['Inter']">
+
+    <!-- HUD FRAME -->
+    <div class="min-h-screen">
+
+        <!-- TOP HUD -->
+        <header class="sticky top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur">
+            <div class="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">
+                <span class="font-['Press_Start_2P'] text-xs text-cyan-400 tracking-widest">
+                    ABDULLAH
+                </span>
+
+                <nav class="flex gap-6 text-xs uppercase tracking-widest text-zinc-400">
+                    <a href="#home" class="hover:text-cyan-400">Home</a>
+                    <a href="#laravel" class="hover:text-cyan-400">Laravel</a>
+                    <a href="#skills" class="hover:text-cyan-400">Extra skill</a>
+                    <a href="#projects" class="hover:text-cyan-400">Projects</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- PAGE -->
+        <main class="mx-auto max-w-6xl px-6 py-20">
+
+            <!-- HOME SECTION -->
+            <section id="home" class="mb-20 scroll-mt-20">
+                <div class="grid gap-16 md:grid-cols-2 items-center">
+
+                    <!-- LEFT -->
+                    <div>
+                        <h1 class="font-['Press_Start_2P'] text-3xl leading-relaxed text-cyan-400">
+                            LARAVEL<br>
+                            DEVELOPER
+                        </h1>
+
+                        <p class="mt-8 text-zinc-400 leading-relaxed max-w-md">
+                            I design and build secure, scalable backend systems
+                            with Laravel, focusing on architecture,
+                            performance, and long-term maintainability.
+                        </p>
+
+                        <div class="mt-10 flex gap-4">
+                            <a href="#projects" class="px-6 py-3 text-xs uppercase tracking-widest
+                              border border-cyan-400 text-cyan-400
+                              hover:bg-cyan-400 hover:text-black
+                              shadow-[0_0_30px_rgba(34,211,238,0.35)]">
+                                View Projects
+                            </a>
+
+                            <a href="https://github.com/Mana007777" class="px-6 py-3 text-xs uppercase tracking-widest
+                              border border-zinc-700 text-zinc-300
+                              hover:border-zinc-400 hover:text-white">
+                                github
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT: CYBERPUNK PIXEL FRAME -->
+                    <div class="relative h-96 border border-zinc-800 overflow-hidden">
+
+                        <!-- GRID BACKGROUND -->
+                        <div class="absolute inset-0
+                    bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),
+                        linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)]
+                    bg-[size:24px_24px]">
+                        </div>
+
+                        <!-- GLOW FRAME -->
+                        <div class="absolute inset-4 border border-cyan-400
+                            shadow-[0_0_40px_rgba(34,211,238,0.35)]">
+                        </div>
+
+                        <!-- PIXEL PORTRAIT - Using a placeholder since we don't have the actual image -->
+                        <img src="pixel.png" alt="Pixel portrait"
+                            class="absolute inset-6 w-full h-full object-cover pixelated" />
+
+                        <!-- STATUS TAG -->
+                        <div class="absolute bottom-4 left-4
+                            font-['Press_Start_2P'] text-xs text-fuchsia-400
+                            bg-black/70 px-3 py-1 border border-fuchsia-400
+                            shadow-[0_0_20px_rgba(232,121,249,0.6)]">
+                            ONLINE
+                        </div>
+
+                        <!-- CORNER DECOR -->
+                        <div class="absolute top-2 right-2 text-fuchsia-400 text-xs font-['Press_Start_2P']">
+                            ID: ADB-01
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- LARAVEL CORE SECTION -->
+            <section id="laravel" class="mb-20 scroll-mt-20">
+                <h2 class="font-['Press_Start_2P'] text-lg text-fuchsia-400 mb-12">
+                    EXECUTABLES
+                </h2>
+
+                <!-- LARAVEL CORE & LIFECYCLE -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-fuchsia-400 mb-6 tracking-widest">
+                        LARAVEL CORE & LIFECYCLE
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I deeply understand Laravel's internal architecture, application lifecycle, and how
+                            framework internals coordinate at runtime.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Application bootstrapping from public/index.php</li>
+                            <li>▸ Framework initialization via bootstrap/app.php</li>
+                            <li>▸ Environment loading and precedence (.env, server vars)</li>
+                            <li>▸ Configuration repository and config caching internals</li>
+                            <li>▸ HTTP Kernel vs Console Kernel responsibilities</li>
+                            <li>▸ Middleware pipeline execution order</li>
+                            <li>▸ Request → Response lifecycle flow</li>
+                            <li>▸ Service provider registration, priority, and boot order</li>
+                            <li>▸ Deferred providers and lazy service loading</li>
+                            <li>▸ Dependency resolution via the IoC container</li>
+                            <li>▸ Contextual bindings and scoped lifetimes</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            I understand how Laravel boots, resolves dependencies, and processes every request
+                            end-to-end.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ROUTING & HTTP LAYER -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-cyan-400 mb-6 tracking-widest">
+                        ROUTING & HTTP LAYER
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I design routing layers with security, performance, and maintainability in mind.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ HTTP verbs and REST semantics</li>
+                            <li>▸ Route parameters and optional parameters</li>
+                            <li>▸ Route constraints and regex validation</li>
+                            <li>▸ Named routes and URL generation</li>
+                            <li>▸ Route groups, prefixes, and namespaces</li>
+                            <li>▸ Middleware assignment and stacking</li>
+                            <li>▸ Implicit and explicit route model binding</li>
+                            <li>▸ Custom route key resolution</li>
+                            <li>▸ Signed and temporary signed routes</li>
+                            <li>▸ Fallback routes and graceful degradation</li>
+                            <li>▸ Route caching and invalidation strategies</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Routing is a contract — not a dumping ground for logic.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CONTROLLERS & REQUEST HANDLING -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-emerald-400 mb-6 tracking-widest">
+                        CONTROLLERS & REQUEST HANDLING
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I keep controllers thin and intentional, acting only as orchestration layers.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Single-action and invokable controllers</li>
+                            <li>▸ Separation of concerns between controllers and services</li>
+                            <li>▸ Form Request validation lifecycle</li>
+                            <li>▸ Authorization via requests and policies</li>
+                            <li>▸ Constructor vs method dependency injection</li>
+                            <li>▸ Avoiding fat controllers and hidden logic</li>
+                            <li>▸ DTO-style request data handling</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Controllers coordinate work — they do not perform it.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- AUTHENTICATION SYSTEM -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-cyan-400 mb-6 tracking-widest">
+                        AUTHENTICATION SYSTEM
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I understand Laravel authentication internals beyond basic login and logout.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Guards and authentication drivers</li>
+                            <li>▸ User providers and credential resolution</li>
+                            <li>▸ Session-based authentication lifecycle</li>
+                            <li>▸ Remember-me token mechanics</li>
+                            <li>▸ Cookie encryption and signing</li>
+                            <li>▸ Login, registration, and logout flows</li>
+                            <li>▸ Email verification internals</li>
+                            <li>▸ Password reset tokens and throttling</li>
+                            <li>▸ Stateful vs stateless authentication</li>
+                            <li>▸ Multi-guard and multi-auth architectures</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Auth is about trust boundaries, not forms.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- AUTHORIZATION & ACCESS CONTROL -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-fuchsia-400 mb-6 tracking-widest">
+                        AUTHORIZATION & ACCESS CONTROL
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I enforce authorization at the correct architectural layers.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Gates vs Policies and trade-offs</li>
+                            <li>▸ Policy auto-discovery</li>
+                            <li>▸ Controller and route authorization helpers</li>
+                            <li>▸ Model-based authorization</li>
+                            <li>▸ Role-based and permission-based systems</li>
+                            <li>▸ Authorization via middleware</li>
+                            <li>▸ Avoiding authorization leaks</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Authorization must be explicit, testable, and auditable.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- ELOQUENT ORM & DATA ACCESS -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-cyan-400 mb-6 tracking-widest">
+                        ELOQUENT ORM & DATA ACCESS
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I use Eloquent intentionally, aware of both its strengths and pitfalls.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ All relationship types including polymorphic relations</li>
+                            <li>▸ Lazy, eager, and lazy eager loading</li>
+                            <li>▸ Preventing lazy loading in production</li>
+                            <li>▸ Solving the N+1 query problem</li>
+                            <li>▸ Query optimization and inspection</li>
+                            <li>▸ Accessors, mutators, and custom casts</li>
+                            <li>▸ Mass assignment protection</li>
+                            <li>▸ Attribute objects and value casting</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            ORM convenience must never hide performance costs.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- DATABASE & CONCURRENCY -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-emerald-400 mb-6 tracking-widest">
+                        DATABASE & CONCURRENCY
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I design databases with scalability and data safety in mind.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Migrations and schema evolution</li>
+                            <li>▸ Foreign keys and referential integrity</li>
+                            <li>▸ Indexes and composite indexing strategies</li>
+                            <li>▸ When indexes help vs hurt performance</li>
+                            <li>▸ Database transactions and rollback safety</li>
+                            <li>▸ Row-level locks and isolation levels</li>
+                            <li>▸ Preventing race conditions</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Data integrity is non-negotiable.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- EVENTS, OBSERVERS & PIPELINES -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-fuchsia-400 mb-6 tracking-widest">
+                        EVENTS, OBSERVERS & PIPELINES
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I use Laravel's event-driven architecture with discipline.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Events and listeners for decoupled workflows</li>
+                            <li>▸ Synchronous vs queued listeners</li>
+                            <li>▸ Model observers and lifecycle hooks</li>
+                            <li>▸ Observer pitfalls and hidden side effects</li>
+                            <li>▸ Observers combined with transactions</li>
+                            <li>▸ Pipeline pattern for request and data processing</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Decoupling is powerful — misuse is dangerous.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- QUEUES, HORIZON & SCHEDULER -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-cyan-400 mb-6 tracking-widest">
+                        QUEUES, HORIZON & SCHEDULER
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I build reliable background processing systems.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Queue jobs and dispatch strategies</li>
+                            <li>▸ Retry policies and failure handling</li>
+                            <li>▸ Idempotent job design</li>
+                            <li>▸ Preventing overlapping jobs</li>
+                            <li>▸ Laravel Horizon monitoring and tuning</li>
+                            <li>▸ Scheduler configuration and cron integration</li>
+                            <li>▸ Choosing scheduler vs queues</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Background work must be observable and fault-tolerant.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- LIVEWIRE & FRONTEND STATE -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-emerald-400 mb-6 tracking-widest">
+                        LIVEWIRE & FRONTEND STATE
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I use Livewire for reactive UIs while respecting backend boundaries.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Livewire component lifecycle</li>
+                            <li>▸ State hydration and dehydration</li>
+                            <li>▸ Wire:model and entanglement</li>
+                            <li>▸ Validation and authorization inside components</li>
+                            <li>▸ Avoiding business logic in Livewire</li>
+                            <li>▸ Performance and DOM diffing awareness</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Livewire is a bridge — not a backend replacement.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CACHING & PERFORMANCE -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-cyan-400 mb-6 tracking-widest">
+                        CACHING & PERFORMANCE
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I optimize applications using Laravel's caching and filesystem tools.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Cache drivers and store selection</li>
+                            <li>▸ Cache tagging and invalidation</li>
+                            <li>▸ Query and response caching</li>
+                            <li>▸ Filesystem abstraction and disk drivers</li>
+                            <li>▸ Signed URLs for file access</li>
+                            <li>▸ Performance trade-offs and bottlenecks</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Caching is a strategy, not a band-aid.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TESTING & QUALITY -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-fuchsia-400 mb-6 tracking-widest">
+                        TESTING & QUALITY
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I treat testing as part of architecture, not an afterthought.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Pest testing philosophy</li>
+                            <li>▸ Feature vs unit tests</li>
+                            <li>▸ HTTP and Livewire testing</li>
+                            <li>▸ Database isolation strategies</li>
+                            <li>▸ Mocking and faking services</li>
+                            <li>▸ Avoiding brittle tests</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Untested code is untrusted code.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- SECURITY & HARDENING -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-emerald-400 mb-6 tracking-widest">
+                        SECURITY & HARDENING
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            I focus on real-world security threats.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ CSRF protection mechanisms</li>
+                            <li>▸ Password hashing and timing attacks</li>
+                            <li>▸ Session fixation and hijacking prevention</li>
+                            <li>▸ Mass assignment and data exposure</li>
+                            <li>▸ Validation as a security layer</li>
+                            <li>▸ Secure file uploads</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Security is about mindset, not checklists.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- DEVELOPMENT PHILOSOPHY -->
+                <div class="mb-20">
+                    <h3 class="font-['Press_Start_2P'] text-2xl md:text-3xl text-fuchsia-400 mb-6 tracking-widest">
+                        DEVELOPMENT PHILOSOPHY
+                    </h3>
+
+                    <div class="max-w-4xl border border-zinc-800 p-8 shadow-[0_0_40px_rgba(255,255,255,0.08)]">
+                        <p class="text-zinc-300 leading-relaxed">
+                            My philosophy drives every architectural decision.
+                        </p>
+
+                        <ul class="mt-6 space-y-2 text-zinc-400 text-sm">
+                            <li>▸ Readable and predictable code</li>
+                            <li>▸ Explicit over implicit behavior</li>
+                            <li>▸ Security-first design</li>
+                            <li>▸ Maintainable structures</li>
+                            <li>▸ Avoiding premature abstraction</li>
+                            <li>▸ Clarity over cleverness</li>
+                        </ul>
+
+                        <p class="mt-6 text-zinc-400 leading-relaxed">
+                            Correctness always comes before speed.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SKILLS SECTION -->
+            <section id="skills" class="mb-20 scroll-mt-20">
+                <h2 class="font-['Press_Start_2P'] text-lg text-cyan-400 mb-12">
+                    MODULES
+                </h2>
+
+                <div class="grid gap-8 md:grid-cols-3">
+                    <!-- Programming Languages -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            PROGRAMMING LANGUAGES
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ PHP</li>
+                            <li>▸ Java</li>
+                            <li>▸ Python</li>
+                            <li>▸ SQL</li>
+                            <li>▸ C++</li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend & Web -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            BACKEND & WEB
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ Laravel (Advanced)</li>
+                            <li>▸ REST API Design</li>
+                            <li>▸ Authentication & Authorization</li>
+                            <li>▸ MVC & Clean Architecture</li>
+                            <li>▸ Server-side Validation</li>
+                            <li>▸ Session & Cookie Handling</li>
+                        </ul>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            DATABASES
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ MySQL</li>
+                            <li>▸ PostgreSQL</li>
+                            <li>▸ SQLite</li>
+                            <li>▸ Indexes & Composite Indexes</li>
+                            <li>▸ Transactions & Rollbacks</li>
+                            <li>▸ Concurrency & Locks</li>
+                        </ul>
+                    </div>
+
+                    <!-- Frontend & UI -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            FRONTEND & UI
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ HTML5</li>
+                            <li>▸ CSS3</li>
+                            <li>▸ Tailwind CSS</li>
+                            <li>▸ Blade Templates</li>
+                            <li>▸ Responsive Design</li>
+                            <li>▸ Basic JavaScript DOM Handling</li>
+                        </ul>
+                    </div>
+
+                    <!-- Operating Systems -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            OPERATING SYSTEMS
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ Windows (Primary)</li>
+                            <li>▸ Linux (Ubuntu, Kali)</li>
+                            <li>▸ Oracle Linux</li>
+                            <li>▸ WSL2 Environment</li>
+                        </ul>
+                    </div>
+
+                    <!-- DevOps & Environment -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            DEVOPS & ENVIRONMENT
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ Docker & Docker Compose</li>
+                            <li>▸ Laravel Sail</li>
+                            <li>▸ Environment Variables</li>
+                            <li>▸ CLI-Based Development</li>
+                            <li>▸ Process Management</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Workflow -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            TOOLS & WORKFLOW
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ Git & GitHub</li>
+                            <li>▸ Linux CLI</li>
+                            <li>▸ VS Code</li>
+                            <li>▸ Postman</li>
+                            <li>▸ VirtualBox</li>
+                        </ul>
+                    </div>
+
+                    <!-- Testing & Debugging -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            TESTING & DEBUGGING
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ Pest Testing</li>
+                            <li>▸ PHPUnit Basics</li>
+                            <li>▸ Manual API Testing</li>
+                            <li>▸ Query Debugging</li>
+                            <li>▸ Log Analysis</li>
+                        </ul>
+                    </div>
+
+                    <!-- Security Awareness -->
+                    <div class="border border-zinc-800 p-6 hover:border-cyan-400 transition">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-4">
+                            SECURITY AWARENESS
+                        </p>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li>▸ Input Validation</li>
+                            <li>▸ Password Hashing</li>
+                            <li>▸ CSRF Protection</li>
+                            <li>▸ Session Security</li>
+                            <li>▸ Basic Network Security Concepts</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROJECTS SECTION -->
+            <section id="projects" class="mb-20 scroll-mt-20">
+                <h2 class="font-['Press_Start_2P'] text-lg text-fuchsia-400 mb-12">
+                    EXECUTABLES
+                </h2>
+
+                <div class="grid gap-8 md:grid-cols-2">
+
+                    <!-- API / BACKEND PROJECTS -->
+                    <div class="md:col-span-2">
+                        <p class="font-['Press_Start_2P'] text-xs text-zinc-500 mb-4">
+                            API / BACKEND SYSTEMS
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-fuchsia-400 shadow-[0_0_30px_rgba(232,121,249,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-fuchsia-400 mb-3">
+                            TICKET_MANAGEMENT_SYSTEM
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            API-driven system for efficient ticket creation, tracking,
+                            prioritization, and lifecycle management.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-fuchsia-400 shadow-[0_0_30px_rgba(232,121,249,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-fuchsia-400 mb-3">
+                            ONLINE_COURSE_PLATFORM
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Udemy-like REST API for course creation, enrollment,
+                            content delivery, and user management.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-fuchsia-400 shadow-[0_0_30px_rgba(232,121,249,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-fuchsia-400 mb-3">
+                            REALTIME_CHAT_API
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            API-based chat system supporting real-time
+                            communication and message delivery.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-fuchsia-400 shadow-[0_0_30px_rgba(232,121,249,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-fuchsia-400 mb-3">
+                            POPCORN_MOVIE
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Movie discovery platform with external API integration,
+                            caching, and optimized database queries.
+                        </p>
+                    </div>
+
+                    <!-- FULL STACK PROJECTS -->
+                    <div class="md:col-span-2 mt-10">
+                        <p class="font-['Press_Start_2P'] text-xs text-zinc-500 mb-4">
+                            FULL-STACK APPLICATIONS
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-3">
+                            SOCIAL_MEDIA_PLATFORM
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Full-stack social networking system with authentication,
+                            user interaction, and content sharing.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-3">
+                            JOB_POSTING_WEBSITE
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Platform for job listings, applications,
+                            and employer-candidate management.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-3">
+                            SECURE_BLOG
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Secure blogging system implementing authentication,
+                            authorization, and best security practices.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-3">
+                            WEATHER_APPLICATION
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Dynamic weather application using backend APIs
+                            for real-time data retrieval.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-3">
+                            VIDEO_GAME_RATING_SYSTEM
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Laravel-based platform for rating,
+                            reviewing, and managing video games.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-cyan-400 shadow-[0_0_30px_rgba(34,211,238,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-cyan-400 mb-3">
+                            PIXEL_POSITION_APP
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            New-generation job posting system focused on
+                            modern UI and scalable backend architecture.
+                        </p>
+                    </div>
+
+                    <!-- PERSONAL & ACADEMIC PROJECTS -->
+                    <div class="md:col-span-2 mt-10">
+                        <p class="font-['Press_Start_2P'] text-xs text-zinc-500 mb-4">
+                            PERSONAL & ACADEMIC PROJECTS
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-emerald-400 shadow-[0_0_30px_rgba(52,211,153,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-emerald-400 mb-3">
+                            SNAKE_GAME
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Classic Snake game implemented in Python.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-emerald-400 shadow-[0_0_30px_rgba(52,211,153,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-emerald-400 mb-3">
+                            ORACLE_DATABASE_SYSTEM
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Complete database system project built using Oracle.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-emerald-400 shadow-[0_0_30px_rgba(52,211,153,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-emerald-400 mb-3">
+                            TELEGRAM_CONTENT_DOWNLOADER
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Python utility for downloading and managing Telegram media.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-emerald-400 shadow-[0_0_30px_rgba(52,211,153,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-emerald-400 mb-3">
+                            FIREFOX_TEST_EXTENSION
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Firefox extension for automated login
+                            and registration test cases.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-emerald-400 shadow-[0_0_30px_rgba(52,211,153,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-emerald-400 mb-3">
+                            AIRLINE_MANAGEMENT_SYSTEM
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Java desktop application for managing airline operations.
+                        </p>
+                    </div>
+
+                    <div
+                        class="border border-zinc-800 p-6 hover:border-emerald-400 shadow-[0_0_30px_rgba(52,211,153,0.15)]">
+                        <p class="font-['Press_Start_2P'] text-xs text-emerald-400 mb-3">
+                            KEYLOGGER_TOOL
+                        </p>
+                        <p class="text-zinc-400 text-sm">
+                            Educational Python project for understanding
+                            system-level input capture.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="border-t border-zinc-800 py-6 text-center text-xs text-zinc-500">
+            © 2024 Abdullah
+        </footer>
+
+    </div>
+
+    <!-- Smooth scrolling for anchor links -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
